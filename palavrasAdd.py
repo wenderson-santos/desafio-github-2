@@ -1,0 +1,1 @@
+#algoritimo para juntar palavras
